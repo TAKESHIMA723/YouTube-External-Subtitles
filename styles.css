@@ -1,0 +1,37 @@
+.yt-ext-sub-toggle-btn {
+  font-size: 11px !important;
+  font-weight: bold !important;
+  color: #fff !important;
+  opacity: 1 !important;
+  width: auto !important;
+  padding: 0 6px !important;
+  letter-spacing: 0.05em;
+  transition: opacity 0.15s;
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  position: relative;
+  z-index: 100;
+}
+
+.yt-ext-sub-toggle-btn[data-enabled="false"] {
+  opacity: 0.4 !important;
+}
+
+#yt-external-subtitle-box {
+  display: none;
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  min-height: 3em;
+  background-color: #000;
+  color: #fff;
+  font-size: 20px;
+  font-family: "Yu Gothic", "Meiryo", "Hiragino Sans", Arial, sans-serif;
+  line-height: 1.6;
+  text-align: center;
+  padding: 10px 16px;
+  box-sizing: border-box;
+  white-space: pre-wrap;
+  word-break: break-word;
+  letter-spacing: 0.03em;
+}

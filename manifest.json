@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube External Subtitles",
+  "version": "1.0",
+  "description": "YouTubeの字幕を動画の外（下部）に表示しますYouTube subtitles will be displayed outside (below) the video.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "YouTube External Subtitles",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
